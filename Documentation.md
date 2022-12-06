@@ -36,7 +36,7 @@ import { Termino } from 'termino';
 ------------>
 
 
-If you want use another class name instead of ```termino-input``` & ```termino-console```, see [Settings](dsds)
+If you want use another class name instead of ```termino-input``` & ```termino-console```, see [Settings](https://github.com/MarketingPipeline/Termino.js/wiki/Documentation#settings)
 
 
 
@@ -76,7 +76,7 @@ Termino(terminalSelector, null, YOUR_CUSTOM_SETTINGS)
 ```
 
 
-You can also change the default scroll up & down keys - see [key-codes](ss)
+You can also change the default scroll up & down keys - see [key-codes](https://github.com/MarketingPipeline/Termino.js/wiki/Documentation#keycodes)
 
 
 
@@ -84,7 +84,7 @@ You can also change the default scroll up & down keys - see [key-codes](ss)
 
 ## Keycodes 
 
-> Note: To change the default "command" key see - [Settings]().
+> Note: To change the default "command" key see - [Settings](https://github.com/MarketingPipeline/Termino.js/wiki/Documentation#settings).
 
 These are the default key codes for a Termino.js instance. 
  
@@ -126,7 +126,7 @@ These are the default key codes for a Termino.js instance.
 
 ## Add Your Own Commands
 
-> Note: To add your own commands to execute via KeyCodes / Keyboard Buttons see - [keycodes].
+> Note: To add your own commands to execute via KeyCodes / Keyboard Buttons see - [keycodes](https://github.com/MarketingPipeline/Termino.js/wiki/Documentation#keycodes).
 
 
 You can add your own commands to a Termino.js instance example below - 
@@ -189,11 +189,10 @@ if(termvalue != "1" && termvalue != "2" && termvalue != "3"){
 basicTerminalApp()
 ```
 
-See also the Termino.js default commands that include (delay, input & etc) - [here](here) 
+See also the Termino.js default commands that include (delay, input & etc) - [Termino Functions](https://github.com/MarketingPipeline/Termino.js/wiki/Documentation#termino-functions) 
 
 
-
-## Terminal Functions
+## Termino Functions
 
 These are the functions you can call via the Termino.js API 
 
