@@ -35,6 +35,6 @@ import { Termino } from 'termino';
 
 If you want use another class name instead of ```termino-input``` & ```termino-console```, see [Settings](https://github.com/MarketingPipeline/Termino.js/wiki/Advanced-usage#settings). 
 
-If you want to add your own custom functions / create animations etc.. see [Advanced Usage](https://github.com/MarketingPipeline/Termino.js/wiki/Advanced-Usage)
+If you want to add your own custom functions / create animations etc, see [Advanced Usage].(https://github.com/MarketingPipeline/Termino.js/wiki/Advanced-Usage)
 
 
