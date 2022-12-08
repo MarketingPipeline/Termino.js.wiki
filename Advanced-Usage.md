@@ -182,3 +182,13 @@ let term = Termino(document.getElementById("Example_Terminal"))
 term.echo("hello world")
 ```
 
+
+
+## ANSI Escape Codes
+
+ANSI Escape Codes are special characters which can be used to control formatting, colors or other output preferences in a text terminal. Escape Codes are non-printing code and will not appear in a Termino.js console output directly. 
+
+Tho you can add support to render these codes via a library such as [ansi_up](https://github.com/drudru/ansi_up) -  A javascript library that converts text with ANSI terminal codes into colorful HTML Zero dependencies.
+
+
+You can also find a complete table of ANSI Escape Codes available at [https://en.wikipedia.org/wiki/ANSI_escape_code](https://en.wikipedia.org/wiki/ANSI_escape_code)
