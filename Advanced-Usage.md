@@ -192,3 +192,10 @@ Tho you can add support to render these codes via a library such as [ansi_up](ht
 
 
 You can also find a complete table of ANSI Escape Codes available at [https://en.wikipedia.org/wiki/ANSI_escape_code](https://en.wikipedia.org/wiki/ANSI_escape_code)
+
+
+## Styling 
+
+Since Termino.js allows you to bring your own styling / HTML! You can customize the looks of your terminal the way you want it! A awesome CSS / SCSS library that will work awesome with Termino.js is [TuiCss](https://github.com/vinibiavatti1/TuiCss) - ```a Text-based user interface CSS library```. 
+
+Tho you can literally bring any CSS framework etc you prefer! 
