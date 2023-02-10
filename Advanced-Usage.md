@@ -200,6 +200,19 @@ Since Termino.js allows you to bring your own styling / HTML! You can customize 
 
 Tho you can literally bring any CSS framework etc you prefer! 
 
+
+## Accessibility 
+
+You might want to add accessibility features to your Termino.js app (in the browser), here is a example of how you might do so!  
+
+### Submit Button 
+To submit a Termino.js input value with a button etc, you can use a keyboard event. Example below -
+
+```js
+document.querySelector(".termino-input").dispatchEvent(new KeyboardEvent('keypress', {'keyCode':13}));
+```
+
+
 ## Create a Plugin
 
 You can create a plugin to share with the community! Here is an basic example of making a plugin for Termino.js
@@ -210,3 +223,5 @@ Termino.yourPlugin = function(pluginFn) {
   pluginFn();
 }
 ```
+
+
