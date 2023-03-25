@@ -1,4 +1,4 @@
-> Note: this is a first **(v1.0.0 release)** - there is little to NO documentation. This project needs contributors like you to help improve documentation, usage & more!
+> Note: This project needs contributors like you to help improve documentation, usage & more!
 
 To start using Termino.js in your web page / HTML page. Define an HTML div tag where the terminal will be contained with a class or ID, as well a ```input``` tag with the class name ```termino-input``` for the terminal input. As well, a  HTML tag (preferably ```code```) with the class name ```termino-console``` for the terminal output. Then create a new terminal instance and convert the DOM element into a live terminal like the example below. 
 
